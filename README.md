@@ -43,7 +43,7 @@ No es una demo: es el mismo tipo de agente que construyo para clientes. Pruébal
 ## Ahora mismo · Currently
 
 <!-- AHORA-MISMO:START -->
-Desarrolla habilidades de agente para Claude Code, incluyendo SEO con IA y despliegue en VPS, en el repositorio [claude-skills](https://github.com/dirafweb/claude-skills). Además, trabaja en una landing personal de marca de IA utilizando Next.js y Tailwind en [faridcomco](https://github.com/dirafweb/faridcomco).
+Desarrolla habilidades para Claude Code, incluyendo SEO con IA y despliegue en VPS, a través del repositorio [claude-skills](https://github.com/dirafweb/claude-skills). Este proyecto es parte de la oferta de Xentris Tech para optimizar la continuidad de sesión y la gestión de dominios entre Hostinger y Vercel.
 <!-- AHORA-MISMO:END -->
 
 <sub>Esta sección se regenera sola cada lunes a partir de mi actividad pública real. <a href="https://github.com/dirafweb/dirafweb/blob/main/.github/workflows/ahora-mismo.yml">Cómo funciona</a>.</sub>
