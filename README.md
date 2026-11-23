@@ -43,7 +43,7 @@ No es una demo: es el mismo tipo de agente que construyo para clientes. Pruébal
 ## Ahora mismo · Currently
 
 <!-- AHORA-MISMO:START -->
-Desarrolla habilidades para Claude Code, incluyendo SEO con IA y despliegue en VPS, a través del repositorio [claude-skills](https://github.com/dirafweb/claude-skills). Este proyecto es parte de la oferta de Xentris Tech para optimizar la continuidad de sesión y la gestión de dominios entre Hostinger y Vercel.
+El repositorio [neona-nexarm](https://github.com/dirafweb/neona-nexarm) es un CRM operado por agentes de IA mediante MCP, con un enfoque en la gobernanza de IA. Este proyecto refleja la aplicación de inteligencia artificial en la gestión de relaciones con clientes.
 <!-- AHORA-MISMO:END -->
 
 <sub>Esta sección se regenera sola cada lunes a partir de mi actividad pública real. <a href="https://github.com/dirafweb/dirafweb/blob/main/.github/workflows/ahora-mismo.yml">Cómo funciona</a>.</sub>
