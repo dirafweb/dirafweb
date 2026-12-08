@@ -43,7 +43,7 @@ No es una demo: es el mismo tipo de agente que construyo para clientes. Pruébal
 ## Ahora mismo · Currently
 
 <!-- AHORA-MISMO:START -->
-Desarrolla el repositorio [neona-nexarm](https://github.com/dirafweb/neona-nexarm), un CRM operado por agentes de IA a través de MCP, con gobernanza de IA. Este proyecto refleja la integración de inteligencia artificial en la gestión de relaciones con clientes.
+Desarrolla el repositorio [neona-nexarm](https://github.com/dirafweb/neona-nexarm), un CRM operado por agentes de IA a través de MCP, que incluye gobernanza de IA. Este proyecto refleja el compromiso con la integración de inteligencia artificial en la gestión de relaciones con clientes.
 <!-- AHORA-MISMO:END -->
 
 <sub>Esta sección se regenera sola cada lunes a partir de mi actividad pública real. <a href="https://github.com/dirafweb/dirafweb/blob/main/.github/workflows/ahora-mismo.yml">Cómo funciona</a>.</sub>
