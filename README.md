@@ -43,7 +43,7 @@ No es una demo: es el mismo tipo de agente que construyo para clientes. Pruébal
 ## Ahora mismo · Currently
 
 <!-- AHORA-MISMO:START -->
-El repositorio [neona-nexarm](https://github.com/dirafweb/neona-nexarm) desarrolla un CRM operado por agentes de IA mediante MCP, con un enfoque en gobernanza de IA. Por otro lado, [inventario-ia](https://github.com/dirafweb/inventario-ia) es un sistema de inventario para YOTA Montacargas.
+Desarrolla un sistema de inventario para YOTA Montacargas en el repositorio [inventario-ia](https://github.com/dirafweb/inventario-ia). También trabaja en un CRM operado por agentes de IA, disponible en [neona-nexarm](https://github.com/dirafweb/neona-nexarm).
 <!-- AHORA-MISMO:END -->
 
 <sub>Esta sección se regenera sola cada lunes a partir de mi actividad pública real. <a href="https://github.com/dirafweb/dirafweb/blob/main/.github/workflows/ahora-mismo.yml">Cómo funciona</a>.</sub>
